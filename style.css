@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#drawingArea {
+    border: 2px solid black;
+    background-color: white;
+    cursor: crosshair;
+}
+
+#clearBtn {
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
